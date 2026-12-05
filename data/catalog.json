@@ -1,0 +1,212 @@
+[
+  {
+    "id": "bemis-independence-3in",
+    "name": "Bemis Independence 3\" Hinged Elevated Toilet Seat",
+    "brand": "Bemis",
+    "category": "riser",
+    "bestFor": "Shared Bathrooms & Heavy-Duty Durability",
+    "riseIn": 3,
+    "riseLabel": "3.0\" lift",
+    "installType": "hinged",
+    "installLabel": "Bolted Hinged",
+    "hasArms": false,
+    "armsLabel": "No arms (pair with frame)",
+    "bowlShapes": ["round", "elongated"],
+    "bowlLabel": "Round or Elongated SKU",
+    "weightCapacityLbs": 1000,
+    "armWidthIn": null,
+    "variantSelectRequired": true,
+    "searchQuery": "Bemis Independence 3 inch Hinged Elevated Toilet Seat",
+    "specLine": "Rise: 3.0\" · Install: Bolts Under Existing Seat (Hinged) · Bowls: Round or Elongated · Rated: 1,000 lb static",
+    "reviewSummary": "Engineered from heavy-duty enameled wood and stainless hardware, the Bemis Independence bolts straight through your toilet mounting holes and stays discreetly beneath your regular toilet seat. Because both the riser ring and seat lift together on hinges, cleaning and shared household use stay effortless while supporting up to 1,000 lbs of static load.",
+    "pros": [
+      "Hinges upward with your existing lid for normal shared-bathroom use and easy cleaning",
+      "1,000 lb static load rating with bolted-down stability that never shifts sideways",
+      "Clean, built-in residential look with dedicated Round and Elongated shapes"
+    ],
+    "cons": [
+      "Requires basic wrench installation at the rear mounting bolts",
+      "No built-in armrests — post-op users need a separate safety frame or grab bar"
+    ]
+  },
+  {
+    "id": "drive-2in1-locking-5in",
+    "name": "Drive Medical 2-in-1 Locking Raised Toilet Seat with Removable Arms",
+    "brand": "Drive Medical",
+    "category": "riser",
+    "bestFor": "Post-Op Hip & Knee Recovery",
+    "riseIn": 5,
+    "riseLabel": "5.0\" lift",
+    "installType": "clamp-locking",
+    "installLabel": "Front Locking Clamp",
+    "hasArms": true,
+    "armsLabel": "Removable padded (18\" span)",
+    "bowlShapes": ["round", "elongated"],
+    "bowlLabel": "Fits most Round & Elongated",
+    "weightCapacityLbs": 300,
+    "armWidthIn": 18,
+    "variantSelectRequired": false,
+    "searchQuery": "Drive Medical 2-in-1 Locking Raised Toilet Seat with Removable Arms",
+    "specLine": "Rise: 5.0\" · Install: Tool-Free Front Locking Clamp · Arm Span: 18\" · Rated: 300 lbs",
+    "reviewSummary": "A hospital discharge staple after total hip or knee replacement, this Drive Medical riser adds a full 5 inches of elevation plus padded push-off arms that click in or detach without tools. Its front turn-dial locking clamp secures tightly onto the porcelain rim in under two minutes, keeping the hips safely above a 90-degree angle.",
+    "pros": [
+      "Full 5-inch elevation helps preserve strict >90° post-op hip precautions",
+      "Tool-free front locking dial installs in minutes and removes easily after recovery",
+      "Padded armrests detach individually for tight vanity clearances or side transfers"
+    ],
+    "cons": [
+      "18-inch inner width between armrests can feel snug for broader hips",
+      "Does not hinge up; other household members either sit elevated or unclamp it"
+    ]
+  },
+  {
+    "id": "carex-hinged-3-5in",
+    "name": "Carex Hinged Toilet Seat Riser (3.5\" Lift)",
+    "brand": "Carex",
+    "category": "riser",
+    "bestFor": "Subtle Everyday Lift Under Existing Seat",
+    "riseIn": 3.5,
+    "riseLabel": "3.5\" lift",
+    "installType": "hinged",
+    "installLabel": "Bolted Hinged",
+    "hasArms": false,
+    "armsLabel": "No arms (pair with frame)",
+    "bowlShapes": ["round", "elongated"],
+    "bowlLabel": "Round or Elongated SKU",
+    "weightCapacityLbs": 300,
+    "armWidthIn": null,
+    "variantSelectRequired": true,
+    "searchQuery": "Carex Hinged Toilet Seat Riser 3.5 inch",
+    "specLine": "Rise: 3.5\" · Install: Hinged Under Existing Seat · Bowls: Round or Elongated · Rated: 300 lbs",
+    "reviewSummary": "Designed for seniors who want ADA-level seat height without clinical-looking clamps, the Carex Hinged Riser installs beneath your current toilet seat and lifts up just like a standard ring. Its 3.5-inch height hits the sweet spot for turning a 15-inch standard toilet into an 18.5-inch comfort-height fixture.",
+    "pros": [
+      "Raises a 15\" standard toilet straight into the 18.5\" ADA comfort sweet spot",
+      "Hinges up smoothly for cleaning and keeps your existing cushioned or wooden seat",
+      "Longer mounting bolts included for quick DIY conversion on standard bowls"
+    ],
+    "cons": [
+      "300 lb weight cap is lower than heavy-duty bolted wood seats",
+      "Sold separately in Round and Elongated shapes — verify bolt-to-rim length first"
+    ]
+  },
+  {
+    "id": "medline-locking-5in-arms",
+    "name": "Medline Locking Raised Toilet Seat with Wide Arms",
+    "brand": "Medline",
+    "category": "riser",
+    "bestFor": "Wider Hip Clearance & 350 lb Support",
+    "riseIn": 5,
+    "riseLabel": "5.0\" lift",
+    "installType": "clamp-locking",
+    "installLabel": "Front Locking Clamp",
+    "hasArms": true,
+    "armsLabel": "Removable wide (20\" span)",
+    "bowlShapes": ["round", "elongated"],
+    "bowlLabel": "Fits most Round & Elongated",
+    "weightCapacityLbs": 350,
+    "armWidthIn": 20,
+    "variantSelectRequired": false,
+    "searchQuery": "Medline Locking Raised Toilet Seat with Arms 350 lb",
+    "specLine": "Rise: 5.0\" · Install: Locking Front Clamp · Arm Span: 20\" Wide · Rated: 350 lbs",
+    "reviewSummary": "Built for users who find 18-inch risers cramped or need extra load margin, the Medline Locking Riser offers a generous 20-inch span between its microban-protected arms and a 350 lb rating. The contoured 5-inch plastic base locks securely onto the bowl lip and includes a front hygiene cutout for easier reach.",
+    "pros": [
+      "Wide 20-inch clearance between armrests avoids thigh pinching when seated",
+      "350 lb capacity provides a sturdier feel than standard 300 lb clamp models",
+      "Microban-treated contoured seat and slip-resistant padded arm sleeves"
+    ],
+    "cons": [
+      "Wider outer arm footprint may bump tight sinks or narrow bathroom walls",
+      "High 5-inch lift can leave petite users' heels off the floor on 17\" comfort toilets"
+    ]
+  },
+  {
+    "id": "oasisspace-standalone-frame",
+    "name": "OasisSpace Stand-Alone Heavy-Duty Toilet Safety Rail Frame",
+    "brand": "OasisSpace",
+    "category": "frame",
+    "bestFor": "Bariatric Support & Pairing with Any Riser",
+    "riseIn": 0,
+    "riseLabel": "0\" (arms only)",
+    "installType": "floor-frame",
+    "installLabel": "Stand-Alone Floor Frame",
+    "hasArms": true,
+    "armsLabel": "Adjustable width (20\"–25\")",
+    "bowlShapes": ["round", "elongated"],
+    "bowlLabel": "Universal (surrounds bowl)",
+    "weightCapacityLbs": 520,
+    "armWidthIn": 25,
+    "variantSelectRequired": false,
+    "searchQuery": "OasisSpace Stand Alone Heavy Duty Toilet Safety Rail 520 lb",
+    "specLine": "Rise: 0\" (Pairs with Any Riser) · Install: Free-Standing Corrosion-Resistant Aluminum · Width: 20\"–25\" · Rated: 520 lbs",
+    "reviewSummary": "Rather than clamping onto porcelain, the OasisSpace Stand-Alone Frame transfers push-off weight directly into the bathroom floor through four suction-cupped aluminum legs. It adjusts in both width and arm height, making it the safest partner for hinged toilet risers, bariatric needs up to 520 lbs, or fragile vintage toilets.",
+    "pros": [
+      "520 lb floor-supported frame puts zero torque or cracking stress on porcelain bowls",
+      "Adjustable width (20\"–25\") and height work seamlessly alongside any hinged riser",
+      "Tool-free assembly and foldable legs allow quick repositioning or travel"
+    ],
+    "cons": [
+      "Does not add seat height by itself — pair with a 3\"–4\" riser for elevation",
+      "Requires ~26 inches of clear floor space around the toilet base"
+    ]
+  },
+  {
+    "id": "vive-compact-4in",
+    "name": "Vive Health Compact Clamp-On Raised Toilet Seat (4\" Lift)",
+    "brand": "Vive Health",
+    "category": "riser",
+    "bestFor": "Compact 4\" Rise for Tight Bathrooms",
+    "riseIn": 4,
+    "riseLabel": "4.0\" lift",
+    "installType": "clamp-locking",
+    "installLabel": "Front Locking Clamp",
+    "hasArms": false,
+    "armsLabel": "Armless compact profile",
+    "bowlShapes": ["round", "elongated"],
+    "bowlLabel": "Fits most Round & Elongated",
+    "weightCapacityLbs": 300,
+    "armWidthIn": null,
+    "variantSelectRequired": false,
+    "searchQuery": "Vive Health Raised Toilet Seat 4 inch Locking",
+    "specLine": "Rise: 4.0\" · Install: Front Locking Clamp · Profile: Armless Compact · Rated: 300 lbs",
+    "reviewSummary": "When a bathroom vanity or tub sits inches from the toilet bowl, armless 4-inch risers are often the cleanest fit. Vive Health's contoured riser adds a balanced 4-inch lift with a slip-resistant locking lip and dual hygiene cutouts, keeping tight powder rooms accessible while still delivering meaningful knee relief.",
+    "pros": [
+      "Balanced 4-inch elevation bridges the gap between subtle 3\" risers and tall 5\" medical units",
+      "Slim armless silhouette clears tight vanities, radiators, and narrow walls",
+      "Lightweight molded composite lifts off quickly for thorough weekly sanitizing"
+    ],
+    "cons": [
+      "No armrests for pushing up — pair with wall grab bars if lower-body strength is limited",
+      "Not hinged; sits on top of the rim rather than folding up with the existing lid"
+    ]
+  },
+  {
+    "id": "hinged-compatible-bidet",
+    "name": "Ultra-Slim Warm-Water Bidet Attachment (Hinged-Riser Compatible)",
+    "brand": "Luxe / Bio Bidet Style",
+    "category": "accessory",
+    "bestFor": "Hands-Free Post-Op Hygiene Upgrade",
+    "riseIn": 0,
+    "riseLabel": "0\" (hygiene add-on)",
+    "installType": "bolt-mount",
+    "installLabel": "Under-Seat Bolt Mount",
+    "hasArms": false,
+    "armsLabel": "N/A (side dial control)",
+    "bowlShapes": ["round", "elongated"],
+    "bowlLabel": "Standard 5.5\" bolt spacing",
+    "weightCapacityLbs": 1000,
+    "armWidthIn": null,
+    "variantSelectRequired": false,
+    "searchQuery": "Ultra Slim Warm Water Bidet Attachment Compatible with Toilet Seat Riser",
+    "specLine": "Profile: < 0.25\" Ultra-Slim Plate · Install: Standard Toilet Bolts · Controls: Dual-Nozzle Warm/Ambient Dial",
+    "reviewSummary": "Twisting and reaching after hip, knee, or back surgery is one of the hardest daily bathroom hurdles. An ultra-slim mechanical bidet attachment slides cleanly beneath bolted hinged risers using the same mounting holes, delivering self-cleaning rear and feminine washes with an easy-turn side lever.",
+    "pros": [
+      "Eliminates painful torso twisting and reaching during joint-replacement recovery",
+      "Ultra-slim mounting bracket stacks cleanly underneath hinged bolt-on risers",
+      "No electrical outlet required — connects directly to existing water supply lines"
+    ],
+    "cons": [
+      "Warm-water models need an accessible hot-water shutoff valve under a nearby sink",
+      "Rear nozzle plate can interfere with clamp-on risers that overhang the back rim"
+    ]
+  }
+]

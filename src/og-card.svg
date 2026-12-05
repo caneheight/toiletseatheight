@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b3d4e" />
+      <stop offset="58%" stop-color="#0e627a" />
+      <stop offset="100%" stop-color="#117b96" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bgGrad)" />
+  <rect x="64" y="64" width="1072" height="502" rx="22" fill="#f3f8fa" />
+  <rect x="110" y="114" width="440" height="44" rx="22" fill="#0e627a" />
+  <text x="136" y="143" fill="#ffffff" font-family="sans-serif" font-size="20" font-weight="700" letter-spacing="1">BATHROOM SAFETY &amp; OT FIT GUIDE</text>
+  <text x="110" y="246" fill="#0c232d" font-family="Georgia, serif" font-size="62" font-weight="700">Toilet Seat Riser Height</text>
+  <text x="110" y="314" fill="#435e6b" font-family="sans-serif" font-size="30">ADA 17"–19" comfort band · Round vs. Elongated · Post-op hip angle</text>
+  <rect x="110" y="416" width="470" height="82" rx="14" fill="#e0f2fe" stroke="#0369a1" stroke-width="3" />
+  <text x="345" y="468" text-anchor="middle" fill="#0369a1" font-family="sans-serif" font-size="27" font-weight="700">Interactive Sizing &amp; Side-by-Side Reviews</text>
+  <rect x="860" y="220" width="54" height="106" rx="10" fill="#cbd5e1" stroke="#0b3d4e" stroke-width="6" />
+  <rect x="860" y="326" width="174" height="34" rx="12" fill="#0e627a" />
+  <path d="M880 364 H1022 L994 468 H906 Z" fill="#ffffff" stroke="#0b3d4e" stroke-width="6" />
+  <line x1="830" y1="472" x2="1060" y2="472" stroke="#0b3d4e" stroke-width="6" stroke-linecap="round" />
+</svg>
